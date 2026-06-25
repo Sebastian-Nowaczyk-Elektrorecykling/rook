@@ -1,0 +1,13 @@
+apiVersion: ceph.rook.io/v1
+kind: CephToolbox
+metadata:
+  name: rook-ceph-tools
+  namespace: rook-ceph
+spec:
+  image: docker.io/rook/ceph:v1.20.1
+  resources:
+    limits:
+      memory: 1Gi
+    requests:
+      cpu: 100m
+      memory: 128Mi
